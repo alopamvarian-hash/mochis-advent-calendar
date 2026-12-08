@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuestro pequeño diciembre — 24 pequeños motivos para sonreír</title>
+<meta name="theme-color" content="#102D4C">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="winter-scene" aria-hidden="true">
+  <div class="sky-layer"></div>
+  <div class="stars-layer" id="starsLayer"></div>
+
+  <div class="moon-wrap">
+    <div class="moon-halo"></div>
+    <div class="moon">
+      <svg class="moon-mark" viewBox="0 0 120 120" focusable="false">
+        <circle cx="60" cy="60" r="44" fill="none" stroke="currentColor" stroke-width="2.2" />
+        <line x1="60" y1="16" x2="60" y2="104" stroke="currentColor" stroke-width="2.2" />
+        <circle cx="60" cy="60" r="7" fill="none" stroke="currentColor" stroke-width="2" />
+        <circle cx="40" cy="40" r="4.5" fill="currentColor" />
+        <circle cx="80" cy="40" r="4.5" fill="currentColor" />
+        <circle cx="38" cy="70" r="5" fill="currentColor" />
+        <circle cx="82" cy="70" r="5" fill="currentColor" />
+        <circle cx="48" cy="88" r="3.8" fill="currentColor" />
+        <circle cx="72" cy="88" r="3.8" fill="currentColor" />
+      </svg>
+    </div>
+  </div>
+
+  <div class="pines-layer pines-back">
+    <div class="pine pine-1"><span class="lights"></span></div>
+    <div class="pine pine-2"><span class="lights"></span></div>
+    <div class="pine pine-3"><span class="lights"></span></div>
+    <div class="pine pine-4"><span class="lights"></span></div>
+  </div>
+
+  <div class="pines-layer pines-front">
+    <div class="pine pine-left-a"><span class="lights"></span></div>
+    <div class="pine pine-left-b"><span class="lights"></span></div>
+    <div class="pine pine-right-a"><span class="lights"></span></div>
+    <div class="pine pine-right-b"><span class="lights"></span></div>
+  </div>
+
+  <div class="ground-layer">
+    <div class="snow-bank"></div>
+    <div class="frozen-lake">
+      <div class="lake-reflection">
+        <svg class="catnoir-mark" viewBox="0 0 140 90" focusable="false">
+          <path d="M26 58 L38 22 L54 44 Q70 38 86 44 L102 22 L114 58 Q114 82 70 82 Q26 82 26 58 Z"
+                fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" />
+          <ellipse cx="50" cy="56" rx="10" ry="5.5" transform="rotate(-10 50 56)"
+                   fill="none" stroke="currentColor" stroke-width="2" />
+          <ellipse cx="90" cy="56" rx="10" ry="5.5" transform="rotate(10 90 56)"
+                   fill="none" stroke="currentColor" stroke-width="2" />
+          <path d="M65 68 Q70 72 75 68" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </div>
+      <div class="lake-ripples"></div>
+    </div>
+  </div>
+</div>
+
+<canvas id="snow" aria-hidden="true"></canvas>
+<button id="music" class="music" aria-pressed="false" aria-label="Activar música ambiental">♪ <span>Música</span></button>
+
+<main>
+  <section id="cover" class="screen active">
+    <p class="kwamis" aria-hidden="true">🐞 &nbsp;✦&nbsp; 🐾</p>
+    <h1>24 pequeños motivos para sonreír</h1>
+    <p class="sub">Un diciembre contigo, un día a la vez.</p>
+    <p class="dedic">Para mi Dalia, de tu Cat Noir.</p>
+    <p class="welcome">Pasa, ponte cómoda. Cada día te espera una ventanita.</p>
+    <p id="countdown" class="countdown"></p>
+    <button id="start" class="btn">Comenzar ✦</button>
+  </section>
+
+  <section id="calendar" class="screen">
+    <h2>Nuestro pequeño diciembre</h2>
+    <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0" id="progress">
+      <div class="bar"><i id="barfill"></i></div><span id="progtext"></span>
+    </div>
+    <div id="grid" class="grid"></div>
+    <button id="home" class="link">← Portada</button>
+    <p class="fine">Hecho a mano, con cariño. Una obra de fans, sin relación oficial con Miraculous.</p>
+  </section>
+</main>
+
+<div id="day" class="overlay" hidden role="dialog" aria-modal="true" aria-label="Sorpresa del día">
+  <div class="stage" id="stage"></div>
+</div>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
